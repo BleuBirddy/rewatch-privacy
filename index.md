@@ -4,13 +4,13 @@ title: ReWatch Privacy Policy
 
 # ReWatch Privacy Policy
 
-_Last updated: December 6, 2026_
+_Last updated December 26, 2026_
 
 ReWatch is a player for video and audio files on iPhone, iPad and Mac. It is made by BleuBirddy.
 
 ## What ReWatch collects
 
-**Nothing.** ReWatch does not collect, store, sell or share any personal data. The developer receives nothing from the app about you or what you play.
+**ReWatch does not send the developer your files, playback history or personal information.** The app saves some information on your device to support playback.
 
 - No account or sign-in.
 - No ads.
@@ -21,39 +21,42 @@ ReWatch is a player for video and audio files on iPhone, iPad and Mac. It is mad
 
 ReWatch keeps a few things so it can work, all in its own storage on your device:
 
-- **Recents:** a list of the files you have opened, with their names and where they are, so you can open them again.
+- **Recents:** up to 50 file names, paths and system bookmarks that let you reopen the files you select.
 - **Your place in each file,** so a film or track carries on where you stopped.
 - **Files you import:** copies of the files you choose to keep in ReWatch.
 - **Your theme.**
+- **Temporary copies:** iOS may hand over a copy when you share a file to ReWatch. The app tries to remove this copy from its Inbox after playback or on a later launch.
 
 While something is playing, ReWatch gives its name and playing time to your device so the lock screen and Control Center can show it and offer play and pause.
 
+New imports are staged in temporary storage. Interrupted copies may remain until the system clears temporary files. On launch, ReWatch moves supported media with the old .partial- prefix into Recovered Imports when possible, even if you placed it there yourself. On iPhone or iPad, check the ReWatch folder in Files to review or delete recovered copies. On Mac, check the app’s Documents folder. Different files with the same name can share a playback position.
+
 ## When something goes online
 
-Nothing does. ReWatch plays files that are on your device or on a drive connected to it, and the player is set so that it cannot open web addresses. If a playlist or a file lists a web address, ReWatch does not contact it; that entry simply does not play.
+ReWatch plays local files and does not stream web addresses. If you choose a file in iCloud Drive or another file provider, the system or provider may download it under its own privacy policy.
 
-The only links are ones you tap yourself on the Licenses screen (this policy, the source code), which open in your browser.
+Links to this policy, GitHub support, source code and licences open in your browser. The sites you visit receive the usual web request information, such as your IP address.
 
 ReWatch has no sharing or upload feature of its own. On iPhone and iPad, files you imported also show in the Files app under ReWatch, where you can move, copy or share them yourself.
 
 ## Backups and Apple
 
-If you back up your device with iCloud or a computer, the backup may include ReWatch's data, including files you imported, under Apple's privacy terms.
+If you back up your device with iCloud or a computer, the backup may include ReWatch data under Apple’s privacy terms. ReWatch requests that imported media be excluded from backup. Keep an independent copy of important files.
 
 Apple can give app developers crash reports and usage statistics from people who have agreed to share them in their device's settings, and crash reports and feedback from TestFlight testers. Apple collects these, under Apple's privacy policy. ReWatch adds nothing to them.
 
 ## Sharing with others
 
-ReWatch shares no data with third parties. It has no advertising, analytics or other third-party services. The open-source code built into it is listed in the app under Licenses.
+ReWatch does not send your media or history to advertisers or analytics providers. It has no advertising, analytics or other third-party services. The open-source code built into it is listed in the app under Licenses.
 
 ## Keeping and deleting your data
 
-Your data stays on your device until you delete it. There is nothing held by the developer to ask to have deleted, and no collection to withdraw consent from.
+Local records remain until replaced or removed. The developer has no copy of these records.
 
-- **Removing a file from Recents** makes ReWatch forget it. The file itself is not touched.
+- **Removing a file from Recents** removes its shortcut. The file itself is not touched.
 - **Deleting an imported file** removes ReWatch's copy. The original, wherever it came from, is not touched.
-- **Your place in a file** stays saved after either of these, until you delete the app. That record holds a position and a code made from the file's name, not the name itself.
-- **Deleting the app** removes ReWatch's data from your device, including imported copies.
+- **Playback positions** can remain after removing a shortcut or deleting a copy. Playing a file to the end and closing it clears its saved position.
+- **Deleting the app on iPhone or iPad** removes its local data, including imported copies. Offloading the app keeps data. On Mac, app data may remain after uninstalling.
 
 None of these touch original files you kept elsewhere, copies you shared, or device backups. Delete those where they are.
 
@@ -67,4 +70,4 @@ If ReWatch changes how it handles data, this page will be updated before that ve
 
 ## Contact
 
-Questions about this policy: open an issue at [github.com/BleuBirddy/ReWatch](https://github.com/BleuBirddy/ReWatch/issues).
+For policy questions, open a public issue at [github.com/BleuBirddy/ReWatch](https://github.com/BleuBirddy/ReWatch/issues). Do not post private filenames, media or personal details.
